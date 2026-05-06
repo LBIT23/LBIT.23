@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  overflow: hidden;
+  color: white;
+}
+
+/* 🎥 Background */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* 🌑 Overlay */
+.overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 40, 0.7);
+  z-index: -1;
+}
+
+/* 🔷 Center content */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+/* 🔵 Circle logo */
+.logo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00aaff;
+  box-shadow: 0 0 25px #00aaff, 0 0 50px #00aaff;
+  margin-bottom: 20px;
+}
+
+/* Title */
+h1 {
+  font-size: 50px;
+  color: #00aaff;
+  text-shadow: 0 0 20px #00aaff;
+  margin-bottom: 30px;
+}
+
+/* 🔵 Icons */
+.icons a {
+  font-size: 50px;
+  margin: 0 20px;
+  color: #00aaff;
+  transition: 0.3s;
+}
+
+.icons a:hover {
+  color: white;
+  text-shadow: 0 0 20px #00aaff, 0 0 40px #00aaff;
+  transform: scale(1.2);
+}
+
+/* 🔘 Music button */
+.music-control {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.music-control button {
+  background: rgba(0, 0, 40, 0.6);
+  border: 2px solid #00aaff;
+  border-radius: 50%;
+  padding: 20px;
+  font-size: 25px;
+  color: #00aaff;
+  cursor: pointer;
+  box-shadow: 0 0 15px #00aaff;
+  transition: 0.3s;
+}
+
+.music-control button:hover {
+  color: white;
+  box-shadow: 0 0 25px #00aaff;
+  transform: scale(1.1);
+}
+.desc {
+  font-size: 28px;   /* 🔥 كبير */
+  color: #00aaff;
+  text-shadow: 0 0 10px #00aaff, 0 0 25px #00aaff, 0 0 50px #00aaff;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
